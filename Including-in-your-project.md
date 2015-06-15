@@ -1,5 +1,3 @@
-## Including in your project
-
 Add the maven repo url to your root build.gradle in the ```buildscript{}``` and ```allProjects{}``` blocks:
 
 ```groovy
