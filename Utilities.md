@@ -20,7 +20,9 @@ CoreUtils contains several classes that provide static utility methods
 `ThreadingUtils` provides methods that help with thread handling
 
 1. `getUiHandler()` - returns a `Handler` that is bound to the UI thread
-2 `runOnUIThread(Runnable action)` - Runs the given `Runnable` on the UI thread
+
+2. `runOnUIThread(Runnable action)` - Runs the given `Runnable` on the UI thread
+
 3. `runOnHandler(Runnable action, Handler handler)` - Runs the given `Runnable` on the thread the given `Handler` is bound to.
 
 ### Other Utility Classes
