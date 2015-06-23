@@ -1,13 +1,13 @@
 ### Observable Lists
 
-In Java, there is no standard way to let a particular object know about a specific change to another object.  This is why third-party implementations of the `Observer` patter are popular among developers.  This library provides a very simple `ListObserver` and an `ObservableList`.
+In Java, there is no standard way to let a particular object know about a specific change to another object.  This is why third-party implementations of the `Observer` pattern are popular among developers.  This library provides a very simple `ListObserver` and an `ObservableList`.
 
 To subscribe to an `ObservableList`:
 
 ```java
 
 ListObserver<Type> listObserver = new ListObserver<> () {...<Implementation goes here>...}
-ObservableList<Type> list = new ObservableListWrapper<>(); // Concrete implementation of ObservableList
+ObservableList<Type> list = new ObservableListWrapper<>(sourceList); // Concrete implementation of ObservableList
 list.getListObserver().addListener(listObserver);
 
 ```
