@@ -6,6 +6,7 @@ First, define the `Event`
 
 public class BroadcastClass {
     
+    // Type corresponds to the data type that this Event is bound to
     private static Event<Type> broadcastEvent = new Event<>();
 
     public static Event<Type> getEvent() { return broadcastEvent; }
